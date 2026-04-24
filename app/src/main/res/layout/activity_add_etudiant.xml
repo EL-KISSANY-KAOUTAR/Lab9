@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#12121F">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="16dp"
+            android:paddingBottom="28dp">
+
+            <TextView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:text="+"
+                android:textColor="#FFFFFF"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="#6C63FF"/>
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nouvel Étudiant"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Remplissez les informations"
+                android:textSize="13sp"
+                android:textColor="#55FFFFFF"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Champ NOM -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NOM"
+            android:textSize="11sp"
+            android:textColor="#6C63FF"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/nom"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Entrez le nom"
+            android:textColorHint="#44FFFFFF"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:inputType="textPersonName"
+            android:background="#1E1E2E"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Champ PRÉNOM -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PRÉNOM"
+            android:textSize="11sp"
+            android:textColor="#6C63FF"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/prenom"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Entrez le prénom"
+            android:textColorHint="#44FFFFFF"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:inputType="textPersonName"
+            android:background="#1E1E2E"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Champ VILLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VILLE"
+            android:textSize="11sp"
+            android:textColor="#6C63FF"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/ville"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:entries="@array/villes"
+            android:background="#1E1E2E"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:popupBackground="#1E1E2E"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Champ SEXE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SEXE"
+            android:textSize="11sp"
+            android:textColor="#6C63FF"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="12dp"/>
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="28dp">
+
+            <RadioButton
+                android:id="@+id/m"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="👨 Homme"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:button="@null"
+                android:gravity="center"
+                android:checked="true"
+                android:background="@drawable/bg_sexe_selector"
+                android:layout_marginEnd="6dp"/>
+
+            <RadioButton
+                android:id="@+id/f"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="👩 Femme"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:button="@null"
+                android:gravity="center"
+                android:background="@drawable/bg_sexe_selector"
+                android:layout_marginStart="6dp"/>
+        </RadioGroup>
+
+        <!-- Bouton Ajouter -->
+        <Button
+            android:id="@+id/add"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="✔ Ajouter l'étudiant"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="#6C63FF"
+            android:elevation="4dp"/>
+
+        <!-- Bouton Annuler -->
+        <Button
+            android:id="@+id/btn_cancel"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="✖ Annuler"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="#FF4B4B"
+            android:layout_marginTop="12dp"
+            android:elevation="4dp"/>
+
+        <View android:layout_height="24dp" android:layout_width="match_parent"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#12121F"
+    android:padding="28dp">
+
+    <!-- Icône -->
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/ic_dialog_info"
+        android:tint="#6C63FF"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Titre -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EduManager"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- Sous-titre -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gestion des étudiants"
+        android:textSize="14sp"
+        android:textColor="#66FFFFFF"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- Séparateur décoratif -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="3dp"
+        android:background="#6C63FF"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- Bouton Ajouter -->
+    <LinearLayout
+        android:id="@+id/btnAjout"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:layout_marginBottom="14dp"
+        android:background="#6C63FF"
+        android:elevation="6dp">
+
+        <TextView
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:text="+"
+            android:textColor="#6C63FF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="#FFFFFF"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Ajouterrrrr un Étudiant"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginStart="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="›"
+            android:textColor="#CCFFFFFF"
+            android:textSize="24sp"/>
+    </LinearLayout>
+
+    <!-- Bouton Liste -->
+    <LinearLayout
+        android:id="@+id/btnListtttt"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:background="#1E1E2E"
+        android:elevation="6dp">
+
+        <TextView
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:text="☰"
+            android:textColor="#6C63FF"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:background="#252545"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Liste des Étudiants"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginStart="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="›"
+            android:textColor="#66FFFFFF"
+            android:textSize="24sp"/>
+    </LinearLayout>
+
+</LinearLayout>
